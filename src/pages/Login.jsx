@@ -37,6 +37,7 @@ export default function Login() {
 
             <div className="w-full max-w-md relative z-10 animate-fadeIn">
                 <div className="glass rounded-2xl shadow-2xl p-10 border border-white/20">
+
                     {/* Header */}
                     <div className="text-center mb-8">
                         <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-2xl mb-4 shadow-lg">
@@ -46,8 +47,23 @@ export default function Login() {
                         <p className="text-gray-600 text-lg">Sign in to your account</p>
                     </div>
 
+                    {/* ✅ Demo Login Box (ADDED ONLY THIS) */}
+                    <div className="bg-blue-50 dark:bg-blue-900/30 p-4 rounded-lg shadow-sm border border-blue-200 dark:border-blue-700 mb-6">
+                        <p className="text-blue-800 dark:text-blue-300 font-semibold mb-1">
+                            Demo Account (Try the App Quickly):
+                        </p>
+                        <p className="text-blue-700 dark:text-blue-400 text-sm">
+                            <strong>Email:</strong> demo@demo.com
+                        </p>
+                        <p className="text-blue-700 dark:text-blue-400 text-sm">
+                            <strong>Password:</strong> demo123
+                        </p>
+                    </div>
+                    {/* END Demo Box */}
+
                     {/* Form */}
                     <form onSubmit={handleLogin} className="space-y-6">
+
                         {/* Email Input */}
                         <div className="space-y-2">
                             <label className="text-sm font-semibold text-gray-700 flex items-center gap-2">
@@ -103,6 +119,7 @@ export default function Login() {
                             </Link>
                         </p>
                     </div>
+
                 </div>
             </div>
         </div>
